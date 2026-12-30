@@ -4,7 +4,7 @@ import requests
 
 app = Flask(__name__)
 
-API_URL = "http://127.0.0.1:8000/api/contact"
+API_URL = "https://fastapi-getinfo.onrender.com/api/contact"
 
 @app.route("/")
 def contact():
